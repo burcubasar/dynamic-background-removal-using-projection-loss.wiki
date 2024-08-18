@@ -2,8 +2,6 @@
 
 Welcome to the dynamic-background-removal-using-projection-loss wiki!
 
-This project descirbes a deep learning based method to dynamically remove background signal from interventional cardiac MRI images to isolate guidewires during a procedure in real-time. The architecture is a modified U-Net. It uses a projection loss to remove cardiac and respiratory motion to isolate the guidewire signal. 
+This work was presented at SCMR 2022. The talk is available here as a PowerPoint. 
 
-I will be uploading the code over the next few weeks.  
-
-![Capture](https://github.com/burcubasar/dynamic-background-removal-using-projection-loss/assets/63012801/aa51310f-b46a-4c42-a364-a559b0249807)
+[SCMR2022_012022_upload_compressed.pptx](https://github.com/user-attachments/files/16651953/SCMR2022_012022_upload_compressed.pptx)
